@@ -1,9 +1,7 @@
 # 💻 Maria Eduarda | Developer
 
 <div align="center">
-
-<img src="assets/banner.webp" width="100%" alt="Pixel art banner com notebook"/>
-
+  <img src="./assets/banner.webp.jpeg" width="100%" alt="Banner pixel art"/>
 </div>
 
 <h3 align="center">Estudante de Desenvolvimento de Sistemas | Back-end & Full Stack</h3>
