@@ -2,24 +2,20 @@
 
 <div align="center">
 
-![Banner](https://capsule-render.vercel.app/api?type=rect&color=001B2E&height=180&section=header&text=HELLO,%20WORLD!&fontSize=45&fontColor=00BFFF&animation=fadeIn&fontAlignY=50&desc=Welcome%20to%20my%20GitHub&descAlignY=75&descSize=18)
+<img src="./assets/banner.webp" width="100%" alt="Pixel art de notebook"/>
 
 </div>
 
 ## 👾 About Me
 
-<img align="right" width="150" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
+Olá! Eu sou a **Maria Eduarda**, estudante de Desenvolvimento de Sistemas e apaixonada por tecnologia, programação e criação de soluções digitais.
 
-Olá! Eu sou a **Maria Eduarda**, estudante de Desenvolvimento de Sistemas e apaixonada por tecnologia, criatividade e desenvolvimento de soluções digitais.
-
-- 🎓 Técnica em Desenvolvimento de Sistemas
-- 💻 Desenvolvedora Web em formação
-- 🎨 Interesse em Front-end e UI/UX
-- 🎵 Criadora do projeto **Entre Notas**
-- 🚀 Sempre aprendendo e explorando novas tecnologias
-- 🌎 Buscando oportunidades para crescer na área de tecnologia
-
-<br clear="right"/>
+- 🎓 Técnica em Desenvolvimento de Sistemas pela ETEC.
+- 💻 Desenvolvedora Web com interesse em Back-end e desenvolvimento Full Stack.
+- ⚙️ Interesse em APIs, banco de dados, autenticação e arquitetura de aplicações.
+- 🎵 Criadora do projeto **Entre Notas**, uma plataforma de avaliações musicais.
+- 🚀 Sempre buscando aprimorar minhas habilidades em desenvolvimento de software.
+- 🌎 Em busca de oportunidades para crescer profissionalmente na área de tecnologia.
 
 ---
 
@@ -27,14 +23,25 @@ Olá! Eu sou a **Maria Eduarda**, estudante de Desenvolvimento de Sistemas e apa
 
 <div align="center">
 
-![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=00BFFF)
-![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=00BFFF)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=00BFFF)
-![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=00BFFF)
-![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=00BFFF)
-![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=00BFFF)
-![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00BFFF)
-![VS Code](https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=00BFFF)
+**Front-end**
+
+<img src="https://skillicons.dev/icons?i=html,css,js"/>
+
+**Back-end & Programming**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,python"/>
+
+**Database & Authentication**
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,supabase"/>
+
+**Tools, Design & Deploy**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,figma"/>
+
+**APIs & Integrations**
+
+Deezer API • Google OAuth
 
 </div>
 
@@ -44,28 +51,21 @@ Olá! Eu sou a **Maria Eduarda**, estudante de Desenvolvimento de Sistemas e apa
 
 ### 🎵 Entre Notas
 
-Uma plataforma desenvolvida como projeto de TCC que conecta pessoas através da música.
+Uma plataforma desenvolvida como projeto de TCC que conecta pessoas através da música, permitindo avaliações, comentários e interações sobre artistas e músicas.
 
-- ⭐ Avaliações musicais com notas de 1 a 5
-- 💬 Comentários e interações entre usuários
-- 🎶 Busca de músicas e artistas
-- 👤 Perfis e feed de avaliações
-- 🔐 Autenticação e gerenciamento de usuários
-- 🌐 Integração com API do Deezer
+- ⭐ Avaliações musicais com notas de 1 a 5.
+- 💬 Comentários e interações entre usuários.
+- 🎶 Busca de músicas, artistas e capas através da API Deezer.
+- 👤 Perfis públicos e feed de avaliações.
+- 🔐 Autenticação de usuários e login com Google.
+- 🗄️ Gerenciamento de dados com Supabase.
+- 🌐 Integração entre Front-end, Back-end e APIs.
 
-**Technologies:** HTML, CSS, JavaScript, Node.js, Express, Supabase, Deezer API
+**Technologies:** HTML, CSS, JavaScript, Node.js, Express, Supabase, PostgreSQL, Google OAuth, Deezer API.
 
 🔗 [Acessar projeto](https://entre-notas-alpha.vercel.app/)
 
----
-
-## 🌌 Currently Exploring
-
-- Desenvolvimento Full Stack
-- APIs e integração de sistemas
-- Banco de dados
-- UI/UX Design
-- Novas tecnologias e boas práticas
+🔗 [Ver repositório](https://github.com/MariaAlvsMelo/tcc)
 
 ---
 
@@ -73,9 +73,9 @@ Uma plataforma desenvolvida como projeto de TCC que conecta pessoas através da 
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MariaAlvsMelo&show_icons=true&theme=tokyonight&hide_border=true)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=MariaAlvsMelo&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MariaAlvsMelo&layout=compact&theme=tokyonight&hide_border=true)
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MariaAlvsMelo&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </div>
 
@@ -85,7 +85,17 @@ Uma plataforma desenvolvida como projeto de TCC que conecta pessoas através da 
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00BFFF)](https://github.com/MariaAlvsMelo)
+<a href="mailto:mariaalvsmelo@gmail.com">
+<img src="https://img.shields.io/badge/E--mail-0D1117?style=for-the-badge&logo=gmail&logoColor=00BFFF"/>
+</a>
+
+<a href="https://linkedin.com/in/mariaalvsmelo">
+<img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00BFFF"/>
+</a>
+
+<a href="https://github.com/MariaAlvsMelo">
+<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00BFFF"/>
+</a>
 
 </div>
 
@@ -96,7 +106,5 @@ Uma plataforma desenvolvida como projeto de TCC que conecta pessoas através da 
 ### 💾 `while(alive) { learn(); build(); repeat(); }`
 
 *Thanks for visiting my digital space!*
-
-![Footer](https://capsule-render.vercel.app/api?type=rect&color=001B2E&height=80&section=footer)
 
 </div>
