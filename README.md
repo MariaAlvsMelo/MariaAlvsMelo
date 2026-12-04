@@ -10,7 +10,7 @@
 
 ## 👾 Sobre mim
 
-- 🎓 Técnica em Desenvolvimento de Sistemas pela ETEC.
+- 🎓 Técnica em Desenvolvimento de Sistemas.
 - 💻 Desenvolvedora Web com interesse especial em Back-end.
 - ⚙️ Interesse em APIs, banco de dados, autenticação e desenvolvimento de aplicações.
 - 🎵 Criadora do **Entre Notas**, plataforma de avaliações e interações musicais.
