@@ -80,8 +80,6 @@
 
 ## 📊 GitHub Stats
 
-## 📊 GitHub Stats
-
 <div align="center">
 
 <img height="160" src="https://github-stats-extended.vercel.app/api?username=MariaAlvsMelo&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
