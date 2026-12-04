@@ -1,42 +1,43 @@
 # 💻 Maria Eduarda | Developer
 
-<div align="center">
+\<div align="center">
 
-![Banner](https://capsule-render.vercel.app/api?type=rect&color=001B2E&height=180&section=header&text=HELLO,%20WORLD!&fontSize=45&fontColor=00BFFF&animation=fadeIn&fontAlignY=50&desc=Welcome%20to%20my%20GitHub&descAlignY=75&descSize=18)
+\<img src="./assets/banner.webp" width="100%" alt="Banner pixel art com notebook"/>
 
-</div>
+\</div>
 
-## 👾 About Me
+## 👾 I'm Maria Eduarda!
 
-<img align="right" width="150" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
+**Estudante de Desenvolvimento de Sistemas | Desenvolvedora Full Stack em formação**
 
-Olá! Eu sou a **Maria Eduarda**, estudante de Desenvolvimento de Sistemas e apaixonada por tecnologia, criatividade e desenvolvimento de soluções digitais.
+Sou apaixonada por tecnologia, desenvolvimento e criação de soluções digitais. Estou sempre buscando aprender novas ferramentas, desenvolver projetos e aprimorar minhas habilidades.
 
-- 🎓 Técnica em Desenvolvimento de Sistemas
-- 💻 Desenvolvedora Web em formação
-- 🎨 Interesse em Front-end e UI/UX
-- 🎵 Criadora do projeto **Entre Notas**
-- 🚀 Sempre aprendendo e explorando novas tecnologias
-- 🌎 Buscando oportunidades para crescer na área de tecnologia
-
-<br clear="right"/>
+- 🎓 Técnica em Desenvolvimento de Sistemas pela ETEC.
+- 💻 Desenvolvo aplicações web Front-end e Back-end.
+- 🎵 Criadora do projeto **Entre Notas**.
+- 🚀 Interesse em desenvolvimento de software e inovação.
+- 🌱 Sempre aprendendo e explorando novas tecnologias.
+- 💼 Em busca de oportunidades para iniciar minha carreira em TI.
 
 ---
 
 ## 🛠️ Technologies & Tools
 
-<div align="center">
+\<div align="center">
 
-![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=00BFFF)
-![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=00BFFF)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=00BFFF)
-![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=00BFFF)
-![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=00BFFF)
-![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=00BFFF)
-![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00BFFF)
-![VS Code](https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=00BFFF)
+**Front-end**
 
-</div>
+\<img src="[https://skillicons.dev/icons?i=html,css,js](https://skillicons.dev/icons?i=html,css,js)" />
+
+**Back-end, Database & APIs**
+
+\<img src="[https://skillicons.dev/icons?i=nodejs,express,python,mysql,supabase](https://skillicons.dev/icons?i=nodejs,express,python,mysql,supabase)" />
+
+**Tools & Deploy**
+
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,vercel](https://skillicons.dev/icons?i=git,github,vscode,vercel)" />
+
+\</div>
 
 ---
 
@@ -44,59 +45,49 @@ Olá! Eu sou a **Maria Eduarda**, estudante de Desenvolvimento de Sistemas e apa
 
 ### 🎵 Entre Notas
 
-Uma plataforma desenvolvida como projeto de TCC que conecta pessoas através da música.
+Plataforma de avaliações musicais desenvolvida como projeto de TCC, conectando ouvintes através de opiniões, comentários e interações sobre músicas e artistas.
 
-- ⭐ Avaliações musicais com notas de 1 a 5
-- 💬 Comentários e interações entre usuários
-- 🎶 Busca de músicas e artistas
-- 👤 Perfis e feed de avaliações
-- 🔐 Autenticação e gerenciamento de usuários
-- 🌐 Integração com API do Deezer
+- ⭐ Avaliações musicais de 1 a 5 estrelas.
+- 💬 Comentários e interações entre usuários.
+- 🎶 Busca de músicas e artistas.
+- 👤 Perfis e feed de avaliações.
+- 🔐 Autenticação e gerenciamento de usuários.
+- 🌐 Integração com a API Deezer.
 
-**Technologies:** HTML, CSS, JavaScript, Node.js, Express, Supabase, Deezer API
+**Technologies:** HTML, CSS, JavaScript, Node.js, Express, Supabase, Deezer API.
 
-🔗 [Acessar projeto](https://entre-notas-alpha.vercel.app/)
+🔗 [Acessar plataforma](https://entre-notas-alpha.vercel.app/)
 
----
-
-## 🌌 Currently Exploring
-
-- Desenvolvimento Full Stack
-- APIs e integração de sistemas
-- Banco de dados
-- UI/UX Design
-- Novas tecnologias e boas práticas
+🔗 [Ver repositório](https://github.com/MariaAlvsMelo/tcc)
 
 ---
 
 ## 📊 GitHub Stats
 
-<div align="center">
+\<div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MariaAlvsMelo&show_icons=true&theme=tokyonight&hide_border=true)
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=MariaAlvsMelo&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=MariaAlvsMelo\&show_icons=true\&theme=tokyonight\&hide_border=true)"/>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MariaAlvsMelo&layout=compact&theme=tokyonight&hide_border=true)
+\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=MariaAlvsMelo&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=MariaAlvsMelo\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
 
-</div>
-
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00BFFF)](https://github.com/MariaAlvsMelo)
-
-</div>
+\</div>
 
 ---
 
-<div align="center">
+## 🌐 Connect with me
 
-### 💾 `while(alive) { learn(); build(); repeat(); }`
+\<div align="center">
 
-*Thanks for visiting my digital space!*
+\<a href="[https://github.com/MariaAlvsMelo](https://github.com/MariaAlvsMelo)"> \<img src="[https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00BFFF](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge\&logo=github\&logoColor=00BFFF)"/> \</a>
 
-![Footer](https://capsule-render.vercel.app/api?type=rect&color=001B2E&height=80&section=footer)
+\</div>
 
-</div>
+---
+
+\<div align="center">
+
+`while(alive) { learn(); code(); evolve(); }`
+
+💙 Thanks for visiting my profile!
+
+\</div>
