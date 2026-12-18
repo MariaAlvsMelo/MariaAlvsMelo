@@ -10,12 +10,12 @@
 
 ## 👾 Sobre mim
 
-- 🎓 Técnica em Desenvolvimento de Sistemas.
-- 💻 Desenvolvedora Web com interesse especial em Back-end.
-- ⚙️ Interesse em APIs, banco de dados, autenticação e desenvolvimento de aplicações.
-- 🎵 Criadora do **Entre Notas**, plataforma de avaliações e interações musicais.
-- 🚀 Sempre aprendendo, construindo projetos e explorando novas tecnologias.
-- 💼 Em busca de oportunidades para iniciar minha carreira na área de TI.
+-  Técnica em Desenvolvimento de Sistemas.
+-  Desenvolvedora Web com interesse especial em Back-end.
+-  Interesse em APIs, banco de dados, autenticação e desenvolvimento de aplicações.
+-  Criadora do **Entre Notas**, plataforma de avaliações e interações musicais.
+-  Sempre aprendendo, construindo projetos e explorando novas tecnologias.
+-  Em busca de oportunidades para iniciar minha carreira na área de TI.
 
 ---
 
@@ -60,12 +60,12 @@
 
 **Entre Notas** é uma plataforma desenvolvida como projeto de TCC que conecta ouvintes através de avaliações, comentários e interações sobre músicas e artistas.
 
-- ⭐ Avaliações de 1 a 5 estrelas.
-- 💬 Comentários e interações.
-- 🎶 Busca de músicas e artistas via Deezer API.
-- 👤 Perfis públicos e feed de avaliações.
-- 🔐 Autenticação com Supabase e Google OAuth.
-- 🗄️ Persistência de dados com PostgreSQL.
+-  Avaliações de 1 a 5 estrelas.
+-  Comentários e interações.
+-  Busca de músicas e artistas via Deezer API.
+-  Perfis públicos e feed de avaliações.
+-  Autenticação com Supabase e Google OAuth.
+-  Persistência de dados com PostgreSQL.
 
 **Tecnologias:** HTML, CSS, JavaScript, Node.js, Express, Supabase, PostgreSQL, Deezer API e Google OAuth.
 
